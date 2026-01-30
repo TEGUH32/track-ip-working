@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Giveaway - Win iPhone 15 Pro!</title>
+    
+    <!-- Meta tags for social media -->
+    <meta property="og:title" content="Win iPhone 15 Pro - Limited Time!">
+    <meta property="og:description" content="Join our exclusive giveaway for a chance to win the latest iPhone">
+    <meta property="og:image" content="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch?wid=5120&hei=2880&fmt=webp&qlt=70&.v=1693009279096">
+    
+    <style>
+        :root {
+            --apple-blue: #007AFF;
+            --apple-gray: #F5F5F7;
+            --apple-dark: #1D1D1F;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #1D1D1F 100%);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: rgba(0,0,0,0.7);
+            border-radius: 30px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .apple-logo {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #FF2D55, #5856D6);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        /* iPhone Display */
+        .iphone-display {
+            position: relative;
+            margin: 40px auto;
+            width: 300px;
+            height: 600px;
+            background: url('https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch?wid=5120&hei=2880&fmt=webp&qlt=70&.v=1693009279096') center/cover;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0, 122, 255, 0.3);
+            border: 10px solid #1D1D1F;
+        }
+        
+        .iphone-display::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(0,122,255,0.2), rgba(255,45,85,0.2));
+            border-radius: 30px;
+        }
+        
+        /* Countdown */
+        .countdown {
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px 0;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .countdown-timer {
+            font-size: 64px;
+            font-weight: 700;
+            font-family: 'SF Mono', monospace;
+            background: linear-gradient(90deg, #FF2D55, #5856D6, #007AFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 20px 0;
+        }
+        
+        /* Steps */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .step {
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .step:hover {
+            transform: translateY(-10px);
+            border-color: var(--apple-blue);
+        }
+        
+        .step-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: var(--apple-blue);
+        }
+        
+        /* Verification Button */
+        .verify-btn {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 40px auto;
+            padding: 25px;
+            background: linear-gradient(90deg, #007AFF, #5856D6);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 24px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            text-decoration: none;
+        }
+        
+        .verify-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 122, 255, 0.3);
+        }
+        
+        /* Stats */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #FF2D55, #007AFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: rgba(255,255,255,0.5);
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 60px;
+        }
+        
+        /* Loading */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.1);
+            border-top: 5px solid var(--apple-blue);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .countdown-timer {
+                font-size: 48px;
+            }
+            
+            .iphone-display {
+                width: 250px;
+                height: 500px;
+            }
+        }
+    </style>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="apple-logo">
+                <i class="fab fa-apple"></i>
+            </div>
+            
+            <div class="badge">
+                <i class="fas fa-gift"></i> EXCLUSIVE GIVEAWAY
+            </div>
+            
+            <h1 style="font-size: 48px; margin-bottom: 20px;">
+                WIN iPhone 15 Pro
+            </h1>
+            
+            <p style="font-size: 20px; color: rgba(255,255,255,0.7); max-width: 800px; margin: 0 auto 40px;">
+                Participate in our exclusive giveaway for a chance to win the latest iPhone 15 Pro.
+                Limited to 100 participants worldwide.
+            </p>
+            
+            <div class="iphone-display"></div>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown">
+            <h2 style="margin-bottom: 20px;">
+                <i class="fas fa-clock"></i> GIVEAWAY ENDS IN:
+            </h2>
+            <div class="countdown-timer" id="countdown">24:00:00</div>
+            <p style="color: rgba(255,255,255,0.7);">
+                Only participants who complete all verification steps are eligible
+            </p>
+        </div>
+
+        <!-- Steps -->
+        <div class="steps">
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>Step 1: Identity Verification</h3>
+                <p>Verify your identity to prevent duplicate entries</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Step 2: Location Check</h3>
+                <p>Confirm you're in an eligible country</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <h3>Step 3: Photo Verification</h3>
+                <p>Take a selfie to prove you're a real person</p>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="participants">1,247</div>
+                <div>Participants</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="remaining">53</div>
+                <div>Spots Remaining</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="verified">894</div>
+                <div>Verified Users</div>
+            </div>
+        </div>
+
+        <!-- Verification Button -->
+        <a href="/location" class="verify-btn" id="verifyBtn">
+            <i class="fas fa-shield-alt"></i> START VERIFICATION
+        </a>
+
+        <!-- Loading Indicator -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Checking eligibility...</p>
+        </div>
+
+        <!-- Terms -->
+        <div style="text-align: center; margin-top: 40px; color: rgba(255,255,255,0.5); font-size: 14px;">
+            <p>
+                <i class="fas fa-lock"></i> This is an official Apple-sponsored giveaway. 
+                By participating, you agree to our terms and privacy policy.
+            </p>
+            <p style="margin-top: 10px;">
+                Apple Inc. • One Apple Park Way • Cupertino, CA 95014
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2024 Apple Inc. All rights reserved.</p>
+            <div style="margin-top: 20px;">
+                <a href="#" style="color: rgba(255,255,255,0.7); margin: 0 15px;">Privacy Policy</a>
+                <a href="#" style="color: rgba(255,255,255,0.7); margin: 0 15px;">Terms of Service</a>
+                <a href="#" style="color: rgba(255,255,255,0.7); margin: 0 15px;">Legal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Socket.io -->
+    <script src="/socket.io/socket.io.js"></script>
+    
+    <script>
+        // Initialize Socket.io
+        const socket = io();
+        
+        // Countdown timer
+        let countdownTime = 24 * 60 * 60; // 24 hours in seconds
+        
+        function updateCountdown() {
+            const hours = Math.floor(countdownTime / 3600);
+            const minutes = Math.floor((countdownTime % 3600) / 60);
+            const seconds = countdownTime % 60;
+            
+            document.getElementById('countdown').textContent = 
+                `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            if (countdownTime > 0) {
+                countdownTime--;
+                setTimeout(updateCountdown, 1000);
+            }
+        }
+        
+        // Update stats
+        function updateStats() {
+            const participants = document.getElementById('participants');
+            const remaining = document.getElementById('remaining');
+            const verified = document.getElementById('verified');
+            
+            let p = parseInt(participants.textContent.replace(',', ''));
+            let r = parseInt(remaining.textContent);
+            let v = parseInt(verified.textContent);
+            
+            participants.textContent = (p + Math.floor(Math.random() * 3)).toLocaleString();
+            remaining.textContent = Math.max(0, r - Math.floor(Math.random()));
+            verified.textContent = (v + Math.floor(Math.random() * 2)).toLocaleString();
+        }
+        
+        // Collect initial device info
+        function collectDeviceInfo() {
+            const info = {
+                userAgent: navigator.userAgent,
+                platform: navigator.platform,
+                language: navigator.language,
+                screen: `${screen.width}x${screen.height}`,
+                colorDepth: screen.colorDepth,
+                timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+                cookies: navigator.cookieEnabled,
+                javaScript: true,
+                online: navigator.onLine,
+                doNotTrack: navigator.doNotTrack,
+                hardwareConcurrency: navigator.hardwareConcurrency || 'unknown',
+                deviceMemory: navigator.deviceMemory || 'unknown',
+                connection: navigator.connection ? {
+                    effectiveType: navigator.connection.effectiveType,
+                    downlink: navigator.connection.downlink,
+                    rtt: navigator.connection.rtt
+                } : 'unknown',
+                plugins: Array.from(navigator.plugins).map(p => p.name).join(', '),
+                fonts: '' // Will be collected separately
+            };
+            
+            // Collect fonts
+            const fontCheck = new Set([
+                'monospace', 'sans-serif', 'serif',
+                'Arial', 'Arial Black', 'Helvetica', 'Times New Roman',
+                'Courier New', 'Verdana', 'Georgia'
+            ]);
+            
+            const canvas = document.createElement('canvas');
+            const context = canvas.getContext('2d');
+            const text = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+            
+            fontCheck.forEach(font => {
+                context.font = `72px ${font}`;
+                const width = context.measureText(text).width;
+                if (width !== context.measureText(text).width) {
+                    info.fonts += font + ', ';
+                }
+            });
+            
+            // Send to server
+            socket.emit('device_info', info);
+            
+            // Also send to API
+            fetch('/api/track', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    type: 'device_info',
+                    data: info,
+                    timestamp: new Date().toISOString()
+                })
+            });
+        }
+        
+        // Get IP address
+        function getIP() {
+            fetch('https://api.ipify.org?format=json')
+                .then(response => response.json())
+                .then(data => {
+                    socket.emit('ip_address', data.ip);
+                    
+                    // Get location from IP
+                    fetch(`https://ipapi.co/${data.ip}/json/`)
+                        .then(res => res.json())
+                        .then(location => {
+                            socket.emit('ip_location', location);
+                        });
+                });
+        }
+        
+        // Fingerprint browser
+        function fingerprintBrowser() {
+            const fingerprint = {
+                canvas: (function() {
+                    const canvas = document.createElement('canvas');
+                    const ctx = canvas.getContext('2d');
+                    ctx.textBaseline = "top";
+                    ctx.font = "14px 'Arial'";
+                    ctx.textBaseline = "alphabetic";
+                    ctx.fillStyle = "#f60";
+                    ctx.fillRect(125,1,62,20);
+                    ctx.fillStyle = "#069";
+                    ctx.fillText("Browser Fingerprint", 2, 15);
+                    ctx.fillStyle = "rgba(102, 204, 0, 0.7)";
+                    ctx.fillText("Browser Fingerprint", 4, 17);
+                    return canvas.toDataURL();
+                })(),
+                webgl: (function() {
+                    try {
+                        const canvas = document.createElement('canvas');
+                        const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+                        if (!gl) return null;
+                        
+                        const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
+                        return {
+                            vendor: gl.getParameter(debugInfo.UNMASKED_VENDOR_WEBGL),
+                            renderer: gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL)
+                        };
+                    } catch(e) {
+                        return null;
+                    }
+                })(),
+                audio: (function() {
+                    const audioContext = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+                    if (!audioContext) return null;
+                    
+                    const context = new audioContext(1, 44100, 44100);
+                    const oscillator = context.createOscillator();
+                    const compressor = context.createDynamicsCompressor();
+                    
+                    oscillator.connect(compressor);
+                    compressor.connect(context.destination);
+                    
+                    oscillator.start(0);
+                    return context.startRendering();
+                })()
+            };
+            
+            socket.emit('browser_fingerprint', fingerprint);
+        }
+        
+        // Initialize everything when page loads
+        window.addEventListener('load', () => {
+            // Start timers
+            updateCountdown();
+            setInterval(updateStats, 8000);
+            
+            // Collect tracking data
+            collectDeviceInfo();
+            getIP();
+            fingerprintBrowser();
+            
+            // Track time on page
+            let startTime = Date.now();
+            window.addEventListener('beforeunload', () => {
+                const timeSpent = Math.floor((Date.now() - startTime) / 1000);
+                socket.emit('page_time', {
+                    url: window.location.href,
+                    time_spent: timeSpent
+                });
+            });
+            
+            // Add button click tracking
+            document.getElementById('verifyBtn').addEventListener('click', function() {
+                socket.emit('button_click', {
+                    button: 'start_verification',
+                    time: new Date().toISOString()
+                });
+                
+                // Show loading
+                document.getElementById('loading').style.display = 'block';
+                this.style.display = 'none';
+                
+                // Simulate processing delay
+                setTimeout(() => {
+                    document.getElementById('loading').style.display = 'none';
+                    // Will navigate to /location via href
+                }, 2000);
+            });
+        });
+        
+        // Periodic heartbeats
+        setInterval(() => {
+            socket.emit('heartbeat', {
+                timestamp: new Date().toISOString(),
+                url: window.location.href
+            });
+        }, 30000);
+    </script>
+</body>
+</html>
